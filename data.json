@@ -1,0 +1,3338 @@
+[
+    {
+        "Account Manager": {
+            "LatAm": {
+                "junior": "$1,300  (74% savings)",
+                "mid": "$2,200  (67% savings)",
+                "senior": "$3,800  (54% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (68% savings)",
+                "mid": "$2,703  (59% savings)",
+                "senior": "$3,784  (55% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (76% savings)",
+                "mid": "$1,400  (79% savings)",
+                "senior": "$1,700  (80% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,667 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Accountant": {
+            "LatAm": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$2,500  (63% savings)",
+                "senior": "$4,000  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (68% savings)",
+                "mid": "$2,703  (59% savings)",
+                "senior": "$3,784  (55% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (78% savings)",
+                "mid": "$1,500  (78% savings)",
+                "senior": "$2,000  (76% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,667 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Accounting Analyst": {
+            "LatAm": {
+                "junior": "$1,400  (72% savings)",
+                "mid": "$2,300  (66% savings)",
+                "senior": "$3,900  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (68% savings)",
+                "mid": "$2,703  (59% savings)",
+                "senior": "$3,784  (55% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (78% savings)",
+                "mid": "$1,500  (78% savings)",
+                "senior": "$1,700  (80% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,667 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Affiliate Manager": {
+            "LatAm": {
+                "junior": "$1,400  (72% savings)",
+                "mid": "$2,300  (66% savings)",
+                "senior": "$3,900  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (68% savings)",
+                "mid": "$2,703  (59% savings)",
+                "senior": "$3,784  (55% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (78% savings)",
+                "mid": "$1,500  (78% savings)",
+                "senior": "$1,800  (78% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,667 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "AI Researcher": {
+            "LatAm": {
+                "junior": "$2,500  (83% savings)",
+                "mid": "$4,000  (75% savings)",
+                "senior": "$6,500  (63% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,054  (86% savings)",
+                "mid": "$3,135  (80% savings)",
+                "senior": "$4,216  (76% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (92% savings)",
+                "mid": "$1,500  (91% savings)",
+                "senior": "$2,000  (89% savings)"
+            },
+            "US": {
+                "junior": "$14,605 ",
+                "mid": "$15,833 ",
+                "senior": "$17,500 "
+            }
+        }
+    },
+    {
+        "Amazon/Etsy Store Manager": {
+            "LatAm": {
+                "junior": "$1,200  (64% savings)",
+                "mid": "$2,000  (52% savings)",
+                "senior": "$3,500  (30% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$2,162  (48% savings)",
+                "senior": "$2,700  (46% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (64% savings)",
+                "mid": "$1,400  (66% savings)",
+                "senior": "$1,700  (66% savings)"
+            },
+            "US": {
+                "junior": "$3,333 ",
+                "mid": "$4,167 ",
+                "senior": "$5,000 "
+            }
+        }
+    },
+    {
+        "AR/VR Developer": {
+            "LatAm": {
+                "junior": "$3,000  (63% savings)",
+                "mid": "$5,000  (47% savings)",
+                "senior": "$7,000  (36% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,162  (73% savings)",
+                "mid": "$3,200  (66% savings)",
+                "senior": "$4,800  (56% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,034  (87% savings)",
+                "mid": "$1,379  (85% savings)",
+                "senior": "$1,724  (84% savings)"
+            },
+            "US": {
+                "junior": "$8,000 ",
+                "mid": "$9,500 ",
+                "senior": "$11,000 "
+            }
+        }
+    },
+    {
+        "Architect": {
+            "LatAm": {
+                "junior": "$2,000  (66% savings)",
+                "mid": "$3,000  (60% savings)",
+                "senior": "$4,000  (56% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,350  (77% savings)",
+                "mid": "$2,200  (71% savings)",
+                "senior": "$3,400  (63% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (79% savings)",
+                "mid": "$1,600  (79% savings)",
+                "senior": "$2,000  (78% savings)"
+            },
+            "US": {
+                "junior": "$5,833 ",
+                "mid": "$7,500 ",
+                "senior": "$9,167 "
+            }
+        }
+    },
+    {
+        "Backend Developer": {
+            "LatAm": {
+                "junior": "$2,900  (72% savings)",
+                "mid": "$4,000  (71% savings)",
+                "senior": "$5,500  (66% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,500  (76% savings)",
+                "mid": "$3,000  (78% savings)",
+                "senior": "$4,200  (74% savings)"
+            },
+            "Philippines": {
+                "junior": "$2,000  (81% savings)",
+                "mid": "$2,800  (80% savings)",
+                "senior": "$3,500  (79% savings)"
+            },
+            "US": {
+                "junior": "$10,375 ",
+                "mid": "$13,866 ",
+                "senior": "$16,316 "
+            }
+        }
+    },
+    {
+        "Blockchain Developer": {
+            "LatAm": {
+                "junior": "$2,300  (72% savings)",
+                "mid": "$4,000  (62% savings)",
+                "senior": "$5,800  (54% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,200  (74% savings)",
+                "mid": "$3,400  (67% savings)",
+                "senior": "$4,500  (64% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,818  (78% savings)",
+                "mid": "$2,182  (79% savings)",
+                "senior": "$2,727  (78% savings)"
+            },
+            "US": {
+                "junior": "$8,333 ",
+                "mid": "$10,416 ",
+                "senior": "$12,500 "
+            }
+        }
+    },
+    {
+        "Blog Writer": {
+            "LatAm": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,800  (61% savings)",
+                "senior": "$3,300  (49% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,297  (72% savings)",
+                "senior": "$2,054  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (68% savings)",
+                "mid": "$1,300  (72% savings)",
+                "senior": "$1,400  (78% savings)"
+            },
+            "US": {
+                "junior": "$3,458 ",
+                "mid": "$4,662 ",
+                "senior": "$6,458 "
+            }
+        }
+    },
+    {
+        "Bookkeeper": {
+            "LatAm": {
+                "junior": "$1,200  (64% savings)",
+                "mid": "$2,000  (52% savings)",
+                "senior": "$3,500  (30% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (68% savings)",
+                "mid": "$1,622  (61% savings)",
+                "senior": "$2,432  (51% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (67% savings)",
+                "mid": "$1,500  (64% savings)",
+                "senior": "$1,700  (66% savings)"
+            },
+            "US": {
+                "junior": "$3,333 ",
+                "mid": "$4,167 ",
+                "senior": "$5,000 "
+            }
+        }
+    },
+    {
+        "Brand Strategist": {
+            "LatAm": {
+                "junior": "$1,500  (78% savings)",
+                "mid": "$2,200  (74% savings)",
+                "senior": "$4,000  (60% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (80% savings)",
+                "mid": "$1,892  (77% savings)",
+                "senior": "$2,703  (73% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,300  ( savings)",
+                "mid": "$1,600  (81% savings)",
+                "senior": "$2,000  (80% savings)"
+            },
+            "US": {
+                "junior": "$6,666 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "Business Analyst": {
+            "LatAm": {
+                "junior": "$1,400  (72% savings)",
+                "mid": "$2,300  (66% savings)",
+                "senior": "$3,800  (54% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (73% savings)",
+                "mid": "$2,500  (63% savings)",
+                "senior": "$3,600  (57% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (78% savings)",
+                "mid": "$1,600  (76% savings)",
+                "senior": "$2,000  (76% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,667 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Business Consultant": {
+            "LatAm": {
+                "junior": "$1,500  (78% savings)",
+                "mid": "$2,500  (70% savings)",
+                "senior": "$3,500  (65% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,000  (70% savings)",
+                "mid": "$3,000  (64% savings)",
+                "senior": "$4,000  (60% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (85% savings)",
+                "mid": "$1,200  (86% savings)",
+                "senior": "$1,400  (86% savings)"
+            },
+            "US": {
+                "junior": "$6,667 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "Business Development Manager": {
+            "LatAm": {
+                "junior": "$1,500  (78% savings)",
+                "mid": "$2,500  (70% savings)",
+                "senior": "$4,000  (60% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,162  (68% savings)",
+                "mid": "$3,243  (61% savings)",
+                "senior": "$4,865  (51% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (82% savings)",
+                "mid": "$1,400  (83% savings)",
+                "senior": "$1,700  (83% savings)"
+            },
+            "US": {
+                "junior": "$6,667 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "Business Intelligence Analyst": {
+            "LatAm": {
+                "junior": "$2,500  (67% savings)",
+                "mid": "$4,000  (54% savings)",
+                "senior": "$5,000  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (78% savings)",
+                "mid": "$2,432  (72% savings)",
+                "senior": "$3,243  (69% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (84% savings)",
+                "mid": "$1,500  (83% savings)",
+                "senior": "$2,000  (81% savings)"
+            },
+            "US": {
+                "junior": "$7,500 ",
+                "mid": "$8,750 ",
+                "senior": "$10,416 "
+            }
+        }
+    },
+    {
+        "Career Coach": {
+            "LatAm": {
+                "junior": "$1,200  (77% savings)",
+                "mid": "$2,050  (67% savings)",
+                "senior": "$3,000  (59% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,200  (77% savings)",
+                "mid": "$1,600  (74% savings)",
+                "senior": "$3,000  (59% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (85% savings)",
+                "mid": "$1,000  (84% savings)",
+                "senior": "$1,200  (84% savings)"
+            },
+            "US": {
+                "junior": "$5,208 ",
+                "mid": "$6,250 ",
+                "senior": "$7,292 "
+            }
+        }
+    },
+    {
+        "Chat Support Agent": {
+            "LatAm": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,800  (51% savings)",
+                "senior": "$2,500  (38% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,243  (66% savings)",
+                "senior": "$1,600  (60% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,200  (67% savings)",
+                "senior": "$1,400  (65% savings)"
+            },
+            "US": {
+                "junior": "$3,313 ",
+                "mid": "$3,667 ",
+                "senior": "$4,000 "
+            }
+        }
+    },
+    {
+        "Chief of Staff": {
+            "LatAm": {
+                "junior": "$2,500  (75% savings)",
+                "mid": "$4,000  (68% savings)",
+                "senior": "$6,500  (57% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,703  (73% savings)",
+                "mid": "$3,784  (70% savings)",
+                "senior": "$5,405  (64% savings)"
+            },
+            "Philippines": {
+                "junior": "$2,000  (80% savings)",
+                "mid": "$2,500  (80% savings)",
+                "senior": "$3,000  (80% savings)"
+            },
+            "US": {
+                "junior": "$10,000 ",
+                "mid": "$12,500 ",
+                "senior": "$15,000 "
+            }
+        }
+    },
+    {
+        "Civil Engineer": {
+            "LatAm": {
+                "junior": "$2,000  (66% savings)",
+                "mid": "$3,000  (60% savings)",
+                "senior": "$4,500  (51% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,162  (63% savings)",
+                "mid": "$3,243  (57% savings)",
+                "senior": "$4,865  (47% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (79% savings)",
+                "mid": "$1,700  (77% savings)",
+                "senior": "$2,300  (75% savings)"
+            },
+            "US": {
+                "junior": "$5,833 ",
+                "mid": "$7,500 ",
+                "senior": "$9,167 "
+            }
+        }
+    },
+    {
+        "Clinical Research Coordinator": {
+            "LatAm": {
+                "junior": "$1,800  (57% savings)",
+                "mid": "$2,750  (45% savings)",
+                "senior": "$4,000  (31% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,350  (68% savings)",
+                "mid": "$2,110  (58% savings)",
+                "senior": "$3,000  (49% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (81% savings)",
+                "mid": "$900  (82% savings)",
+                "senior": "$1,000  (83% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,000 ",
+                "senior": "$5,833 "
+            }
+        }
+    },
+    {
+        "Cloud Engineer": {
+            "LatAm": {
+                "junior": "$2,500  (75% savings)",
+                "mid": "$4,000  (68% savings)",
+                "senior": "$5,800  (61% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,000  (80% savings)",
+                "mid": "$3,200  (74% savings)",
+                "senior": "$5,500  (63% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (88% savings)",
+                "mid": "$1,600  (87% savings)",
+                "senior": "$2,200  (85% savings)"
+            },
+            "US": {
+                "junior": "$10,000 ",
+                "mid": "$12,500 ",
+                "senior": "$15,000 "
+            }
+        }
+    },
+    {
+        "Communications Manager": {
+            "LatAm": {
+                "junior": "$1,500  (76% savings)",
+                "mid": "$2,000  (75% savings)",
+                "senior": "$4,000  (58% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (78% savings)",
+                "mid": "$1,892  (76% savings)",
+                "senior": "$2,703  (72% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,250  (80% savings)",
+                "mid": "$1,430  (82% savings)",
+                "senior": "$1,785  (81% savings)"
+            },
+            "US": {
+                "junior": "$6,250 ",
+                "mid": "$7,916 ",
+                "senior": "$9,583 "
+            }
+        }
+    },
+    {
+        "Community Manager": {
+            "LatAm": {
+                "junior": "$1,600  (62% savings)",
+                "mid": "$2,500  (54% savings)",
+                "senior": "$3,200  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,459  (73% savings)",
+                "senior": "$2,162  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (81% savings)",
+                "mid": "$1,200  (78% savings)",
+                "senior": "$1,400  (79% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,416 ",
+                "senior": "$6,666 "
+            }
+        }
+    },
+    {
+        "Compliance Specialist": {
+            "LatAm": {
+                "junior": "$1,600  (68% savings)",
+                "mid": "$2,700  (60% savings)",
+                "senior": "$4,300  (48% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (68% savings)",
+                "mid": "$2,703  (59% savings)",
+                "senior": "$3,784  (55% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (80% savings)",
+                "mid": "$1,200  (82% savings)",
+                "senior": "$1,400  (83% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,667 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Content Writer": {
+            "LatAm": {
+                "junior": "$1,500  (64% savings)",
+                "mid": "$2,000  (60% savings)",
+                "senior": "$3,000  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,351  (73% savings)",
+                "senior": "$1,892  (70% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,200  (76% savings)",
+                "senior": "$1,400  (78% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,000 ",
+                "senior": "$6,250 "
+            }
+        }
+    },
+    {
+        "Contract Reviewer": {
+            "LatAm": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$2,500  (63% savings)",
+                "senior": "$4,000  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (68% savings)",
+                "mid": "$2,703  (59% savings)",
+                "senior": "$3,784  (55% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (84% savings)",
+                "mid": "$1,000  (85% savings)",
+                "senior": "$1,145  (86% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,667 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Copy Editor": {
+            "LatAm": {
+                "junior": "$1,200  (71% savings)",
+                "mid": "$2,000  (66% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,514  (74% savings)",
+                "senior": "$2,270  (70% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,200  (79% savings)",
+                "senior": "$1,350  (82% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Copywriter": {
+            "LatAm": {
+                "junior": "$1,500  (74% savings)",
+                "mid": "$2,000  (72% savings)",
+                "senior": "$3,000  (64% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (83% savings)",
+                "mid": "$1,405  (80% savings)",
+                "senior": "$2,200  (74% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (83% savings)",
+                "mid": "$1,200  (83% savings)",
+                "senior": "$1,400  (83% savings)"
+            },
+            "US": {
+                "junior": "$5,833 ",
+                "mid": "$7,083 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Course Creator": {
+            "LatAm": {
+                "junior": "$1,050  (74% savings)",
+                "mid": "$1,700  (66% savings)",
+                "senior": "$2,250  (63% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (66% savings)",
+                "mid": "$1,600  (68% savings)",
+                "senior": "$2,600  (57% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (80% savings)",
+                "mid": "$1,000  (80% savings)",
+                "senior": "$1,300  (78% savings)"
+            },
+            "US": {
+                "junior": "$4,000 ",
+                "mid": "$5,000 ",
+                "senior": "$6,000 "
+            }
+        }
+    },
+    {
+        "Crisis Communication Consultant": {
+            "LatAm": {
+                "junior": "$1,500  (80% savings)",
+                "mid": "$2,500  (73% savings)",
+                "senior": "$5,000  (56% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (78% savings)",
+                "mid": "$2,162  (76% savings)",
+                "senior": "$2,973  (74% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,250  (83% savings)",
+                "mid": "$1,515  (83% savings)",
+                "senior": "$1,785  (84% savings)"
+            },
+            "US": {
+                "junior": "$7,500 ",
+                "mid": "$9,166 ",
+                "senior": "$11,250 "
+            }
+        }
+    },
+    {
+        "Cryptography Expert": {
+            "LatAm": {
+                "junior": " ( savings)",
+                "mid": "$5,500  (43% savings)",
+                "senior": "$8,000  (29% savings)"
+            },
+            "South Africa": {
+                "junior": " ( savings)",
+                "mid": "$3,400  (65% savings)",
+                "senior": "$5,600  (50% savings)"
+            },
+            "Philippines": {
+                "junior": " ( savings)",
+                "mid": "$2,000  (79% savings)",
+                "senior": "$3,000  (73% savings)"
+            },
+            "US": {
+                "junior": "$7,916 ",
+                "mid": "$9,583 ",
+                "senior": "$11,250 "
+            }
+        }
+    },
+    {
+        "Customer Experience Specialist": {
+            "LatAm": {
+                "junior": "$1,500  (57% savings)",
+                "mid": "$2,750  (39% savings)",
+                "senior": "$3,750  (33% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,500  (67% savings)",
+                "senior": "$2,000  (64% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,100  (76% savings)",
+                "senior": "$1,200  (79% savings)"
+            },
+            "US": {
+                "junior": "$3,500 ",
+                "mid": "$4,500 ",
+                "senior": "$5,600 "
+            }
+        }
+    },
+    {
+        "Customer Support Representative": {
+            "LatAm": {
+                "junior": "$1,000  (68% savings)",
+                "mid": "$1,800  (57% savings)",
+                "senior": "$3,300  (37% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (68% savings)",
+                "mid": "$1,243  (70% savings)",
+                "senior": "$1,946  (63% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (68% savings)",
+                "mid": "$1,100  (74% savings)",
+                "senior": "$1,200  (77% savings)"
+            },
+            "US": {
+                "junior": "$3,125 ",
+                "mid": "$4,167 ",
+                "senior": "$5,208 "
+            }
+        }
+    },
+    {
+        "Data Analyst": {
+            "LatAm": {
+                "junior": "$2,000  (71% savings)",
+                "mid": "$3,500  (56% savings)",
+                "senior": "$4,500  (51% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (81% savings)",
+                "mid": "$2,000  (75% savings)",
+                "senior": "$3,000  (67% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (83% savings)",
+                "mid": "$1,500  (81% savings)",
+                "senior": "$2,000  (78% savings)"
+            },
+            "US": {
+                "junior": "$7,000 ",
+                "mid": "$7,916 ",
+                "senior": "$9,166 "
+            }
+        }
+    },
+    {
+        "Data Entry Specialist": {
+            "LatAm": {
+                "junior": "$1,000  (54% savings)",
+                "mid": "$1,700  (40% savings)",
+                "senior": "$2,800  (20% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (54% savings)",
+                "mid": "$1,243  (56% savings)",
+                "senior": "$1,600  (54% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (54% savings)",
+                "mid": "$1,100  (61% savings)",
+                "senior": "$1,200  (66% savings)"
+            },
+            "US": {
+                "junior": "$2,167 ",
+                "mid": "$2,833 ",
+                "senior": "$3,500 "
+            }
+        }
+    },
+    {
+        "Data Scientist": {
+            "LatAm": {
+                "junior": "$2,000  (81% savings)",
+                "mid": "$3,500  (70% savings)",
+                "senior": "$5,000  (63% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,162  (79% savings)",
+                "mid": "$3,243  (72% savings)",
+                "senior": "$4,324  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,164  (89% savings)",
+                "mid": "$1,755  (85% savings)",
+                "senior": "$2,182  (84% savings)"
+            },
+            "US": {
+                "junior": "$10,416 ",
+                "mid": "$11,666 ",
+                "senior": "$13,333 "
+            }
+        }
+    },
+    {
+        "Database Administrator": {
+            "LatAm": {
+                "junior": "$1,800  (71% savings)",
+                "mid": "$3,200  (60% savings)",
+                "senior": "$4,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,400  (78% savings)",
+                "mid": "$2,300  (71% savings)",
+                "senior": "$3,200  (67% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (81% savings)",
+                "mid": "$1,600  (80% savings)",
+                "senior": "$2,200  (77% savings)"
+            },
+            "US": {
+                "junior": "$6,250 ",
+                "mid": "$7,916 ",
+                "senior": "$9,583 "
+            }
+        }
+    },
+    {
+        "DevOps Engineer": {
+            "LatAm": {
+                "junior": "$2,500  (77% savings)",
+                "mid": "$4,500  (61% savings)",
+                "senior": "$5,800  (54% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,300  (79% savings)",
+                "mid": "$3,300  (72% savings)",
+                "senior": "$5,000  (60% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,455  (87% savings)",
+                "mid": "$1,818  (84% savings)",
+                "senior": "$2,273  (82% savings)"
+            },
+            "US": {
+                "junior": "$11,055 ",
+                "mid": "$11,666 ",
+                "senior": "$12,500 "
+            }
+        }
+    },
+    {
+        "Digital Campaign Manager": {
+            "LatAm": {
+                "junior": "$1,400  (76% savings)",
+                "mid": "$2,300  (69% savings)",
+                "senior": "$3,900  (57% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (72% savings)",
+                "mid": "$2,703  (64% savings)",
+                "senior": "$3,784  (59% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (79% savings)",
+                "mid": "$1,400  (81% savings)",
+                "senior": "$1,700  (81% savings)"
+            },
+            "US": {
+                "junior": "$5,833 ",
+                "mid": "$7,500 ",
+                "senior": "$9,167 "
+            }
+        }
+    },
+    {
+        "Digital Painter": {
+            "LatAm": {
+                "junior": "$1,200  (65% savings)",
+                "mid": "$1,900  (59% savings)",
+                "senior": "$3,400  (47% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,351  (71% savings)",
+                "senior": "$2,162  (67% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,200  (74% savings)",
+                "senior": "$1,500  (77% savings)"
+            },
+            "US": {
+                "junior": "$3,458 ",
+                "mid": "$4,662 ",
+                "senior": "$6,458 "
+            }
+        }
+    },
+    {
+        "Dropshipping Specialist": {
+            "LatAm": {
+                "junior": "$1,100  (67% savings)",
+                "mid": "$1,900  (54% savings)",
+                "senior": "$3,300  (34% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (68% savings)",
+                "mid": "$1,622  (61% savings)",
+                "senior": "$2,432  (51% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (64% savings)",
+                "mid": "$1,400  (66% savings)",
+                "senior": "$1,700  (66% savings)"
+            },
+            "US": {
+                "junior": "$3,333 ",
+                "mid": "$4,167 ",
+                "senior": "$5,000 "
+            }
+        }
+    },
+    {
+        "E-commerce Strategist": {
+            "LatAm": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$2,500  (63% savings)",
+                "senior": "$4,000  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (68% savings)",
+                "mid": "$2,703  (59% savings)",
+                "senior": "$3,784  (55% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (76% savings)",
+                "mid": "$1,600  (76% savings)",
+                "senior": "$2,000  (76% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,667 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Editor": {
+            "LatAm": {
+                "junior": "$1,200  (71% savings)",
+                "mid": "$2,000  (66% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,514  (74% savings)",
+                "senior": "$2,270  (70% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,200  (79% savings)",
+                "senior": "$1,500  (80% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Electrical Engineer": {
+            "LatAm": {
+                "junior": "$2,000  (68% savings)",
+                "mid": "$3,000  (62% savings)",
+                "senior": "$5,000  (48% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,162  (65% savings)",
+                "mid": "$3,243  (59% savings)",
+                "senior": "$4,865  (49% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (84% savings)",
+                "mid": "$1,500  (81% savings)",
+                "senior": "$2,000  (79% savings)"
+            },
+            "US": {
+                "junior": "$6,250 ",
+                "mid": "$7,917 ",
+                "senior": "$9,583 "
+            }
+        }
+    },
+    {
+        "Email Marketing Specialist": {
+            "LatAm": {
+                "junior": "$1,500  (64% savings)",
+                "mid": "$1,800  (69% savings)",
+                "senior": "$3,500  (51% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,514  (74% savings)",
+                "senior": "$2,270  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,200  (79% savings)",
+                "senior": "$1,400  (80% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,833 ",
+                "senior": "$7,083 "
+            }
+        }
+    },
+    {
+        "Embedded Systems Engineer": {
+            "LatAm": {
+                "junior": "$1,800  (76% savings)",
+                "mid": "$2,500  (73% savings)",
+                "senior": "$3,500  (68% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,890  (75% savings)",
+                "mid": "$3,000  (67% savings)",
+                "senior": "$4,000  (63% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,400  (81% savings)",
+                "mid": "$1,500  (84% savings)",
+                "senior": "$2,000  (82% savings)"
+            },
+            "US": {
+                "junior": "$7,500 ",
+                "mid": "$9,166 ",
+                "senior": "$10,833 "
+            }
+        }
+    },
+    {
+        "Environmental Consultant": {
+            "LatAm": {
+                "junior": "$2,250  (55% savings)",
+                "mid": "$3,750  (42% savings)",
+                "senior": "$5,250  (34% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$2,400  (63% savings)",
+                "senior": "$3,600  (55% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (84% savings)",
+                "mid": "$1,000  (85% savings)",
+                "senior": "$1,200  (85% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,500 ",
+                "senior": "$8,000 "
+            }
+        }
+    },
+    {
+        "ESL Teacher": {
+            "LatAm": {
+                "junior": "$1,200  (60% savings)",
+                "mid": "$1,600  (54% savings)",
+                "senior": "$2,100  (48% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,135  (62% savings)",
+                "mid": "$1,500  (57% savings)",
+                "senior": "$2,000  (50% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (73% savings)",
+                "mid": "$1,000  (71% savings)",
+                "senior": "$1,300  (68% savings)"
+            },
+            "US": {
+                "junior": "$3,000 ",
+                "mid": "$3,500 ",
+                "senior": "$4,000 "
+            }
+        }
+    },
+    {
+        "Ethical Hacker / Penetration Tester": {
+            "LatAm": {
+                "junior": " ( savings)",
+                "mid": "$3,000  (67% savings)",
+                "senior": "$7,000  (35% savings)"
+            },
+            "South Africa": {
+                "junior": " ( savings)",
+                "mid": "$3,300  (64% savings)",
+                "senior": "$5,500  (49% savings)"
+            },
+            "Philippines": {
+                "junior": " ( savings)",
+                "mid": "$1,455  (84% savings)",
+                "senior": "$1,818  (83% savings)"
+            },
+            "US": {
+                "junior": "$7,500 ",
+                "mid": "$9,166 ",
+                "senior": "$10,833 "
+            }
+        }
+    },
+    {
+        "Executive Assistant": {
+            "LatAm": {
+                "junior": "$1,500  (64% savings)",
+                "mid": "$2,500  (57% savings)",
+                "senior": "$4,000  (47% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (68% savings)",
+                "mid": "$2,162  (63% savings)",
+                "senior": "$3,243  (57% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,300  (78% savings)",
+                "senior": "$1,400  (81% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Executive Coach": {
+            "LatAm": {
+                "junior": "$2,000  (73% savings)",
+                "mid": "$3,250  (63% savings)",
+                "senior": "$4,750  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,703  (63% savings)",
+                "mid": "$3,784  (57% savings)",
+                "senior": "$5,405  (47% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,500  (79% savings)",
+                "mid": "$1,900  (78% savings)",
+                "senior": "$2,300  (77% savings)"
+            },
+            "US": {
+                "junior": "$7,292 ",
+                "mid": "$8,750 ",
+                "senior": "$10,208 "
+            }
+        }
+    },
+    {
+        "Finance Manager": {
+            "LatAm": {
+                "junior": "$2,500  (63% savings)",
+                "mid": "$3,500  (58% savings)",
+                "senior": "$6,000  (40% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,162  (68% savings)",
+                "mid": "$3,243  (61% savings)",
+                "senior": "$4,865  (51% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (84% savings)",
+                "mid": "$1,500  (82% savings)",
+                "senior": "$2,000  (80% savings)"
+            },
+            "US": {
+                "junior": "$6,667 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "Financial Analyst": {
+            "LatAm": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$2,500  (63% savings)",
+                "senior": "$4,000  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (68% savings)",
+                "mid": "$2,703  (59% savings)",
+                "senior": "$3,784  (55% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (78% savings)",
+                "mid": "$1,500  (78% savings)",
+                "senior": "$1,700  (80% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,667 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Frontend Developer": {
+            "LatAm": {
+                "junior": "$2,500  (63% savings)",
+                "mid": "$3,800  (58% savings)",
+                "senior": "$4,800  (57% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,200  (68% savings)",
+                "mid": "$2,700  (70% savings)",
+                "senior": "$3,600  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,800  (74% savings)",
+                "mid": "$2,600  (71% savings)",
+                "senior": "$3,200  (72% savings)"
+            },
+            "US": {
+                "junior": "$6,813 ",
+                "mid": "$9,099 ",
+                "senior": "$11,236 "
+            }
+        }
+    },
+    {
+        "Full Stack Developer": {
+            "LatAm": {
+                "junior": "$2,900  (72% savings)",
+                "mid": "$4,000  (71% savings)",
+                "senior": "$5,500  (66% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,500  (76% savings)",
+                "mid": "$3,500  (75% savings)",
+                "senior": "$5,500  (66% savings)"
+            },
+            "Philippines": {
+                "junior": "$2,000  (81% savings)",
+                "mid": "$2,800  (80% savings)",
+                "senior": "$3,500  (79% savings)"
+            },
+            "US": {
+                "junior": "$10,400 ",
+                "mid": "$13,900 ",
+                "senior": "$16,400 "
+            }
+        }
+    },
+    {
+        "Game Developer": {
+            "LatAm": {
+                "junior": "$2,307  (76% savings)",
+                "mid": "$4,000  (60% savings)",
+                "senior": "$5,000  (54% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,080  (78% savings)",
+                "mid": "$2,900  (71% savings)",
+                "senior": "$4,300  (60% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (88% savings)",
+                "mid": "$1,700  (83% savings)",
+                "senior": "$2,400  (78% savings)"
+            },
+            "US": {
+                "junior": "$9,666 ",
+                "mid": "$10,000 ",
+                "senior": "$10,833 "
+            }
+        }
+    },
+    {
+        "Ghostwriter": {
+            "LatAm": {
+                "junior": "$1,100  (74% savings)",
+                "mid": "$1,900  (67% savings)",
+                "senior": "$3,400  (55% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,200  (71% savings)",
+                "mid": "$1,800  (69% savings)",
+                "senior": "$2,300  (69% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,200  (79% savings)",
+                "senior": "$1,500  (80% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Graphic Designer": {
+            "LatAm": {
+                "junior": "$1,500  (57% savings)",
+                "mid": "$2,000  (57% savings)",
+                "senior": "$3,500  (46% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,351  (71% savings)",
+                "senior": "$2,162  (67% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (68% savings)",
+                "mid": "$1,300  (72% savings)",
+                "senior": "$1,500  (77% savings)"
+            },
+            "US": {
+                "junior": "$3,458 ",
+                "mid": "$4,662 ",
+                "senior": "$6,458 "
+            }
+        }
+    },
+    {
+        "Growth Hacker": {
+            "LatAm": {
+                "junior": "$1,500  (76% savings)",
+                "mid": "$2,000  (75% savings)",
+                "senior": "$4,000  (58% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (78% savings)",
+                "mid": "$1,892  (76% savings)",
+                "senior": "$2,703  (72% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (82% savings)",
+                "mid": "$1,300  (84% savings)",
+                "senior": "$1,500  (84% savings)"
+            },
+            "US": {
+                "junior": "$6,250 ",
+                "mid": "$7,916 ",
+                "senior": "$9,583 "
+            }
+        }
+    },
+    {
+        "HR Manager": {
+            "LatAm": {
+                "junior": "$1,500  (76% savings)",
+                "mid": "$2,500  (68% savings)",
+                "senior": "$4,000  (58% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (78% savings)",
+                "mid": "$2,162  (73% savings)",
+                "senior": "$3,243  (66% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (84% savings)",
+                "mid": "$1,100  (86% savings)",
+                "senior": "$1,200  (87% savings)"
+            },
+            "US": {
+                "junior": "$6,250 ",
+                "mid": "$7,917 ",
+                "senior": "$9,583 "
+            }
+        }
+    },
+    {
+        "Illustrator": {
+            "LatAm": {
+                "junior": "$1,500  (57% savings)",
+                "mid": "$2,000  (57% savings)",
+                "senior": "$3,400  (47% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,351  (71% savings)",
+                "senior": "$2,162  (67% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (68% savings)",
+                "mid": "$1,500  (68% savings)",
+                "senior": "$1,700  (74% savings)"
+            },
+            "US": {
+                "junior": "$3,458 ",
+                "mid": "$4,662 ",
+                "senior": "$6,458 "
+            }
+        }
+    },
+    {
+        "Industrial Designer": {
+            "LatAm": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$2,500  (60% savings)",
+                "senior": "$4,000  (47% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,135  (77% savings)",
+                "mid": "$1,703  (73% savings)",
+                "senior": "$2,540  (66% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (80% savings)",
+                "mid": "$1,200  (81% savings)",
+                "senior": "$1,500  (80% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,250 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Influencer Marketing Manager": {
+            "LatAm": {
+                "junior": "$1,800  (69% savings)",
+                "mid": "$2,500  (65% savings)",
+                "senior": "$3,500  (58% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,189  (80% savings)",
+                "mid": "$1,730  (76% savings)",
+                "senior": "$2,595  (69% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (83% savings)",
+                "mid": "$1,200  (83% savings)",
+                "senior": "$1,400  (83% savings)"
+            },
+            "US": {
+                "junior": "$5,833 ",
+                "mid": "$7,083 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Influencer Outreach Manager": {
+            "LatAm": {
+                "junior": "$1,300  (69% savings)",
+                "mid": "$2,200  (62% savings)",
+                "senior": "$3,800  (49% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,400  (76% savings)",
+                "senior": "$2,100  (72% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,400  (76% savings)",
+                "senior": "$1,700  (77% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Intellectual Property Consultant": {
+            "LatAm": {
+                "junior": "$1,800  (73% savings)",
+                "mid": "$3,000  (64% savings)",
+                "senior": "$4,800  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,162  (68% savings)",
+                "mid": "$3,243  (61% savings)",
+                "senior": "$4,865  (51% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (85% savings)",
+                "mid": "$1,200  (86% savings)",
+                "senior": "$1,400  (86% savings)"
+            },
+            "US": {
+                "junior": "$6,667 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "Interior Designer": {
+            "LatAm": {
+                "junior": "$1,600  (62% savings)",
+                "mid": "$2,500  (57% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,100  (74% savings)",
+                "mid": "$1,700  (71% savings)",
+                "senior": "$2,400  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,400  (76% savings)",
+                "senior": "$1,800  (76% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Journalist": {
+            "LatAm": {
+                "junior": "$1,500  (64% savings)",
+                "mid": "$2,500  (57% savings)",
+                "senior": "$4,000  (47% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,514  (74% savings)",
+                "senior": "$2,270  (70% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (81% savings)",
+                "mid": "$1,000  (83% savings)",
+                "senior": "$1,200  (84% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Legal Consultant": {
+            "LatAm": {
+                "junior": "$1,800  (73% savings)",
+                "mid": "$3,000  (64% savings)",
+                "senior": "$5,000  (50% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,500  (78% savings)",
+                "mid": "$2,500  (70% savings)",
+                "senior": "$3,800  (62% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (85% savings)",
+                "mid": "$1,290  (85% savings)",
+                "senior": "$1,615  (84% savings)"
+            },
+            "US": {
+                "junior": "$6,667 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "Localization Specialist": {
+            "LatAm": {
+                "junior": "$1,200  (76% savings)",
+                "mid": "$2,000  (68% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (80% savings)",
+                "mid": "$1,514  (76% savings)",
+                "senior": "$2,270  (70% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (80% savings)",
+                "mid": "$1,150  (82% savings)",
+                "senior": "$1,350  (82% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,250 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Logo Designer": {
+            "LatAm": {
+                "junior": "$1,500  (57% savings)",
+                "mid": "$2,000  (57% savings)",
+                "senior": "$3,400  (47% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,351  (71% savings)",
+                "senior": "$2,162  (67% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (68% savings)",
+                "mid": "$1,300  (72% savings)",
+                "senior": "$1,500  (77% savings)"
+            },
+            "US": {
+                "junior": "$3,458 ",
+                "mid": "$4,662 ",
+                "senior": "$6,458 "
+            }
+        }
+    },
+    {
+        "Machine Learning Engineer": {
+            "LatAm": {
+                "junior": "$2,800  (79% savings)",
+                "mid": "$3,500  (75% savings)",
+                "senior": "$6,500  (58% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,892  (86% savings)",
+                "mid": "$2,973  (79% savings)",
+                "senior": "$4,054  (74% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,091  (92% savings)",
+                "mid": "$1,455  (90% savings)",
+                "senior": "$1,818  (88% savings)"
+            },
+            "US": {
+                "junior": "$13,163 ",
+                "mid": "$14,166 ",
+                "senior": "$15,416 "
+            }
+        }
+    },
+    {
+        "Marketing Analyst": {
+            "LatAm": {
+                "junior": "$1,800  (69% savings)",
+                "mid": "$2,300  (68% savings)",
+                "senior": "$3,500  (58% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (81% savings)",
+                "mid": "$1,622  (77% savings)",
+                "senior": "$2,432  (71% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (83% savings)",
+                "mid": "$1,200  (83% savings)",
+                "senior": "$1,400  (83% savings)"
+            },
+            "US": {
+                "junior": "$5,833 ",
+                "mid": "$7,083 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Mechanical Engineer": {
+            "LatAm": {
+                "junior": "$2,000  (66% savings)",
+                "mid": "$3,000  (60% savings)",
+                "senior": "$4,500  (51% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,162  (63% savings)",
+                "mid": "$3,243  (57% savings)",
+                "senior": "$4,865  (47% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (81% savings)",
+                "mid": "$1,600  (79% savings)",
+                "senior": "$2,100  (77% savings)"
+            },
+            "US": {
+                "junior": "$5,833 ",
+                "mid": "$7,500 ",
+                "senior": "$9,167 "
+            }
+        }
+    },
+    {
+        "Medical Writer": {
+            "LatAm": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$2,500  (60% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$1,800  (71% savings)",
+                "senior": "$3,000  (60% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (80% savings)",
+                "mid": "$1,300  (79% savings)",
+                "senior": "$2,000  (73% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,250 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Mental Health Counselor": {
+            "LatAm": {
+                "junior": "$2,000  (52% savings)",
+                "mid": "$2,500  (50% savings)",
+                "senior": "$3,500  (40% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,200  (71% savings)",
+                "mid": "$1,600  (68% savings)",
+                "senior": "$2,700  (54% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,150  (77% savings)",
+                "senior": "$2,000  (66% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,000 ",
+                "senior": "$5,833 "
+            }
+        }
+    },
+    {
+        "Mobile App Developer (iOS, Android)": {
+            "LatAm": {
+                "junior": "$2,000  (79% savings)",
+                "mid": "$4,000  (58% savings)",
+                "senior": "$5,500  (44% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,400  (74% savings)",
+                "mid": "$3,300  (65% savings)",
+                "senior": "$5,200  (47% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,300  (86% savings)",
+                "mid": "$1,600  (83% savings)",
+                "senior": "$2,200  (78% savings)"
+            },
+            "US": {
+                "junior": "$9,406 ",
+                "mid": "$9,509 ",
+                "senior": "$9,804 "
+            }
+        }
+    },
+    {
+        "Motion Graphics Designer": {
+            "LatAm": {
+                "junior": "$1,500  (77% savings)",
+                "mid": "$2,100  (75% savings)",
+                "senior": "$3,600  (64% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (84% savings)",
+                "mid": "$1,514  (82% savings)",
+                "senior": "$2,270  (77% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (83% savings)",
+                "mid": "$1,500  (82% savings)",
+                "senior": "$1,700  (83% savings)"
+            },
+            "US": {
+                "junior": "$6,386 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "Music Producer": {
+            "LatAm": {
+                "junior": "$1,250  (70% savings)",
+                "mid": "$2,000  (66% savings)",
+                "senior": "$3,000  (60% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,500  (64% savings)",
+                "mid": "$2,800  (52% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,250  (79% savings)",
+                "senior": "$1,700  (77% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Network Engineer": {
+            "LatAm": {
+                "junior": "$1,900  (75% savings)",
+                "mid": "$3,300  (64% savings)",
+                "senior": "$4,700  (58% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,500  (80% savings)",
+                "mid": "$2,400  (74% savings)",
+                "senior": "$3,300  (71% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (84% savings)",
+                "mid": "$1,500  (84% savings)",
+                "senior": "$2,000  (82% savings)"
+            },
+            "US": {
+                "junior": "$7,500 ",
+                "mid": "$9,166 ",
+                "senior": "$11,250 "
+            }
+        }
+    },
+    {
+        "NFT Developer": {
+            "LatAm": {
+                "junior": "$2,300  (72% savings)",
+                "mid": "$4,000  (62% savings)",
+                "senior": "$5,800  (54% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,700  (80% savings)",
+                "mid": "$2,700  (74% savings)",
+                "senior": "$3,700  (70% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,818  (78% savings)",
+                "mid": "$2,182  (79% savings)",
+                "senior": "$2,727  (78% savings)"
+            },
+            "US": {
+                "junior": "$8,333 ",
+                "mid": "$10,416 ",
+                "senior": "$12,500 "
+            }
+        }
+    },
+    {
+        "Nutritionist/Dietitian": {
+            "LatAm": {
+                "junior": "$1,050  (75% savings)",
+                "mid": "$1,700  (66% savings)",
+                "senior": "$2,250  (61% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (68% savings)",
+                "mid": "$2,162  (57% savings)",
+                "senior": "$3,243  (44% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,200  (76% savings)",
+                "senior": "$1,400  (76% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,000 ",
+                "senior": "$5,833 "
+            }
+        }
+    },
+    {
+        "Online Therapist": {
+            "LatAm": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$2,500  (60% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,200  (76% savings)",
+                "mid": "$1,600  (74% savings)",
+                "senior": "$2,700  (64% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (80% savings)",
+                "mid": "$1,100  (82% savings)",
+                "senior": "$1,300  (83% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,250 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Online Tutor": {
+            "LatAm": {
+                "junior": "$1,200  (60% savings)",
+                "mid": "$1,800  (45% savings)",
+                "senior": "$2,100  (37% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (64% savings)",
+                "mid": "$1,400  (57% savings)",
+                "senior": "$1,700  (49% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (73% savings)",
+                "mid": "$1,000  (69% savings)",
+                "senior": "$1,300  (61% savings)"
+            },
+            "US": {
+                "junior": "$3,000 ",
+                "mid": "$3,259 ",
+                "senior": "$3,333 "
+            }
+        }
+    },
+    {
+        "Paid Ads Specialist": {
+            "LatAm": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$1,800  (71% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,300  (74% savings)",
+                "mid": "$1,730  (72% savings)",
+                "senior": "$2,300  (69% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (78% savings)",
+                "mid": "$1,500  (76% savings)",
+                "senior": "$1,700  (77% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,250 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Partnership Coordinator": {
+            "LatAm": {
+                "junior": "$1,300  (69% savings)",
+                "mid": "$2,200  (62% savings)",
+                "senior": "$3,800  (49% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (68% savings)",
+                "mid": "$2,162  (63% savings)",
+                "senior": "$3,243  (57% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (71% savings)",
+                "mid": "$1,400  (76% savings)",
+                "senior": "$1,700  (77% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Payroll Specialist": {
+            "LatAm": {
+                "junior": "$1,300  (69% savings)",
+                "mid": "$2,200  (62% savings)",
+                "senior": "$3,800  (49% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (68% savings)",
+                "mid": "$2,162  (63% savings)",
+                "senior": "$3,243  (57% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (74% savings)",
+                "mid": "$1,500  (74% savings)",
+                "senior": "$1,700  (77% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Personal Assistant": {
+            "LatAm": {
+                "junior": "$1,200  (64% savings)",
+                "mid": "$2,000  (52% savings)",
+                "senior": "$3,500  (30% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (68% savings)",
+                "mid": "$1,622  (61% savings)",
+                "senior": "$2,432  (51% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,300  (69% savings)",
+                "senior": "$1,500  (70% savings)"
+            },
+            "US": {
+                "junior": "$3,333 ",
+                "mid": "$4,167 ",
+                "senior": "$5,000 "
+            }
+        }
+    },
+    {
+        "Pharmaceutical Consultant": {
+            "LatAm": {
+                "junior": "$2,000  (70% savings)",
+                "mid": "$3,250  (61% savings)",
+                "senior": "$4,750  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$2,703  (59% savings)",
+                "mid": "$3,784  (55% savings)",
+                "senior": "$5,405  (46% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,375  (79% savings)",
+                "mid": "$1,750  (79% savings)",
+                "senior": "$2,250  (78% savings)"
+            },
+            "US": {
+                "junior": "$6,667 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "Podcast Editor": {
+            "LatAm": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,600  (62% savings)",
+                "senior": "$2,250  (55% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (59% savings)",
+                "mid": "$2,162  (48% savings)",
+                "senior": "$3,000  (40% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (76% savings)",
+                "mid": "$1,000  (76% savings)",
+                "senior": "$1,200  (76% savings)"
+            },
+            "US": {
+                "junior": "$3,333 ",
+                "mid": "$4,167 ",
+                "senior": "$5,000 "
+            }
+        }
+    },
+    {
+        "Power BI Analyst": {
+            "LatAm": {
+                "junior": "$1,800  (69% savings)",
+                "mid": "$3,200  (55% savings)",
+                "senior": "$4,500  (46% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,800  (69% savings)",
+                "mid": "$2,800  (60% savings)",
+                "senior": "$3,300  (60% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,500  (74% savings)",
+                "mid": "$2,000  (72% savings)",
+                "senior": "$2,800  (66% savings)"
+            },
+            "US": {
+                "junior": "$5,833 ",
+                "mid": "$7,083 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "PPC Specialist (Google Ads, Facebook Ads)": {
+            "LatAm": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$2,000  (68% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,189  (76% savings)",
+                "mid": "$1,730  (72% savings)",
+                "senior": "$2,595  (65% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (80% savings)",
+                "mid": "$1,600  (74% savings)",
+                "senior": "$2,200  (71% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,250 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "PR Specialist": {
+            "LatAm": {
+                "junior": "$1,500  (70% savings)",
+                "mid": "$2,000  (68% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (78% savings)",
+                "mid": "$1,622  (74% savings)",
+                "senior": "$2,432  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (80% savings)",
+                "mid": "$1,200  (81% savings)",
+                "senior": "$1,600  (79% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,250 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Project Manager": {
+            "LatAm": {
+                "junior": "$1,500  (78% savings)",
+                "mid": "$2,500  (70% savings)",
+                "senior": "$4,000  (60% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (80% savings)",
+                "mid": "$2,400  (71% savings)",
+                "senior": "$3,800  (62% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,300  (81% savings)",
+                "mid": "$1,700  (80% savings)",
+                "senior": "$2,200  (78% savings)"
+            },
+            "US": {
+                "junior": "$6,667 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "Proofreader": {
+            "LatAm": {
+                "junior": "$1,200  (65% savings)",
+                "mid": "$1,800  (61% savings)",
+                "senior": "$3,300  (49% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,297  (72% savings)",
+                "senior": "$2,054  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (77% savings)",
+                "mid": "$1,000  (79% savings)",
+                "senior": "$1,250  (81% savings)"
+            },
+            "US": {
+                "junior": "$3,458 ",
+                "mid": "$4,662 ",
+                "senior": "$6,458 "
+            }
+        }
+    },
+    {
+        "Property Manager": {
+            "LatAm": {
+                "junior": "$1,750  (56% savings)",
+                "mid": "$3,000  (40% savings)",
+                "senior": "$4,000  (33% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,200  (70% savings)",
+                "mid": "$1,900  (62% savings)",
+                "senior": "$2,400  (60% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (73% savings)",
+                "mid": "$1,300  (74% savings)",
+                "senior": "$1,500  (75% savings)"
+            },
+            "US": {
+                "junior": "$4,000 ",
+                "mid": "$5,000 ",
+                "senior": "$6,000 "
+            }
+        }
+    },
+    {
+        "Publishing Consultant": {
+            "LatAm": {
+                "junior": "$1,300  (74% savings)",
+                "mid": "$2,100  (66% savings)",
+                "senior": "$3,600  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,135  (77% savings)",
+                "mid": "$1,703  (73% savings)",
+                "senior": "$2,540  (66% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (80% savings)",
+                "mid": "$1,200  (81% savings)",
+                "senior": "$1,350  (82% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,250 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "QA Engineer / Software Tester": {
+            "LatAm": {
+                "junior": "$2,000  (72% savings)",
+                "mid": "$3,800  (54% savings)",
+                "senior": "$4,500  (59% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,800  (74% savings)",
+                "mid": "$2,600  (69% savings)",
+                "senior": "$3,500  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (84% savings)",
+                "mid": "$1,400  (83% savings)",
+                "senior": "$1,700  (84% savings)"
+            },
+            "US": {
+                "junior": "$7,028 ",
+                "mid": "$8,298 ",
+                "senior": "$10,942 "
+            }
+        }
+    },
+    {
+        "Real Estate Assistant": {
+            "LatAm": {
+                "junior": "$1,500  (50% savings)",
+                "mid": "$2,000  (43% savings)",
+                "senior": "$2,700  (33% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (64% savings)",
+                "mid": "$1,400  (60% savings)",
+                "senior": "$1,900  (53% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (67% savings)",
+                "mid": "$1,200  (66% savings)",
+                "senior": "$1,400  (65% savings)"
+            },
+            "US": {
+                "junior": "$3,000 ",
+                "mid": "$3,500 ",
+                "senior": "$4,000 "
+            }
+        }
+    },
+    {
+        "Real Estate Lead Specialist": {
+            "LatAm": {
+                "junior": "$1,500  (57% savings)",
+                "mid": "$2,750  (39% savings)",
+                "senior": "$4,250  (40% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,700  (62% savings)",
+                "senior": "$2,500  (65% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (66% savings)",
+                "mid": "$1,600  (64% savings)",
+                "senior": "$2,000  (72% savings)"
+            },
+            "US": {
+                "junior": "$3,500 ",
+                "mid": "$4,500 ",
+                "senior": "$7,110 "
+            }
+        }
+    },
+    {
+        "Remote Physician": {
+            "LatAm": {
+                "junior": "$2,750  (84% savings)",
+                "mid": "$4,250  (80% savings)",
+                "senior": "$5,750  (77% savings)"
+            },
+            "South Africa": {
+                "junior": "$4,865  (71% savings)",
+                "mid": "$6,486  (69% savings)",
+                "senior": "$8,108  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,700  (90% savings)",
+                "mid": "$2,250  (89% savings)",
+                "senior": "$2,800  (89% savings)"
+            },
+            "US": {
+                "junior": "$16,667 ",
+                "mid": "$20,833 ",
+                "senior": "$25,000 "
+            }
+        }
+    },
+    {
+        "Research Scientist": {
+            "LatAm": {
+                "junior": "$2,000  (66% savings)",
+                "mid": "$3,250  (57% savings)",
+                "senior": "$4,750  (48% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,400  (76% savings)",
+                "mid": "$1,800  (76% savings)",
+                "senior": "$3,250  (65% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,250  (79% savings)",
+                "mid": "$1,750  (77% savings)",
+                "senior": "$2,300  (75% savings)"
+            },
+            "US": {
+                "junior": "$5,833 ",
+                "mid": "$7,500 ",
+                "senior": "$9,167 "
+            }
+        }
+    },
+    {
+        "Reservationist Specialist": {
+            "LatAm": {
+                "junior": "$1,150  (61% savings)",
+                "mid": "$2,000  (45% savings)",
+                "senior": "$3,000  (32% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (66% savings)",
+                "mid": "$1,300  (65% savings)",
+                "senior": "$2,000  (55% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (66% savings)",
+                "mid": "$1,200  (67% savings)",
+                "senior": "$1,400  (68% savings)"
+            },
+            "US": {
+                "junior": "$2,917 ",
+                "mid": "$3,667 ",
+                "senior": "$4,417 "
+            }
+        }
+    },
+    {
+        "Sales Representative": {
+            "LatAm": {
+                "junior": "$1,200  (71% savings)",
+                "mid": "$2,000  (66% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,100  (74% savings)",
+                "mid": "$1,400  (76% savings)",
+                "senior": "$2,000  (73% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,200  (79% savings)",
+                "senior": "$1,400  (81% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Security Engineer": {
+            "LatAm": {
+                "junior": " ( savings)",
+                "mid": "$3,500  (72% savings)",
+                "senior": "$6,500  (59% savings)"
+            },
+            "South Africa": {
+                "junior": " ( savings)",
+                "mid": "$2,500  (80% savings)",
+                "senior": "$3,500  (78% savings)"
+            },
+            "Philippines": {
+                "junior": " ( savings)",
+                "mid": "$1,455  (88% savings)",
+                "senior": "$1,818  (89% savings)"
+            },
+            "US": {
+                "junior": "$10,755 ",
+                "mid": "$12,500 ",
+                "senior": "$15,916 "
+            }
+        }
+    },
+    {
+        "SEO Specialist": {
+            "LatAm": {
+                "junior": "$1,500  (64% savings)",
+                "mid": "$2,000  (66% savings)",
+                "senior": "$3,500  (47% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (74% savings)",
+                "mid": "$1,622  (72% savings)",
+                "senior": "$2,432  (64% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (74% savings)",
+                "mid": "$1,500  (74% savings)",
+                "senior": "$1,700  (75% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,833 ",
+                "senior": "$6,666 "
+            }
+        }
+    },
+    {
+        "Shopify Developer": {
+            "LatAm": {
+                "junior": "$2,000  (68% savings)",
+                "mid": "$2,500  (65% savings)",
+                "senior": "$3,800  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,500  (76% savings)",
+                "mid": "$2,400  (66% savings)",
+                "senior": "$3,300  (58% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (81% savings)",
+                "mid": "$1,500  (79% savings)",
+                "senior": "$2,000  (75% savings)"
+            },
+            "US": {
+                "junior": "$6,250 ",
+                "mid": "$7,083 ",
+                "senior": "$7,916 "
+            }
+        }
+    },
+    {
+        "Shopify Specialist": {
+            "LatAm": {
+                "junior": "$1,300  (69% savings)",
+                "mid": "$2,200  (62% savings)",
+                "senior": "$3,800  (49% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (68% savings)",
+                "mid": "$2,162  (63% savings)",
+                "senior": "$3,243  (57% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (71% savings)",
+                "mid": "$1,600  (73% savings)",
+                "senior": "$2,000  (73% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Smart Contract Developer": {
+            "LatAm": {
+                "junior": "$2,300  (78% savings)",
+                "mid": "$4,000  (68% savings)",
+                "senior": "$5,800  (61% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,900  (82% savings)",
+                "mid": "$3,000  (76% savings)",
+                "senior": "$4,000  (73% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,818  (83% savings)",
+                "mid": "$2,182  (83% savings)",
+                "senior": "$2,727  (82% savings)"
+            },
+            "US": {
+                "junior": "$10,416 ",
+                "mid": "$12,500 ",
+                "senior": "$15,000 "
+            }
+        }
+    },
+    {
+        "SOC Analyst": {
+            "LatAm": {
+                "junior": " ( savings)",
+                "mid": "$3,000  (55% savings)",
+                "senior": "$5,500  (27% savings)"
+            },
+            "South Africa": {
+                "junior": " ( savings)",
+                "mid": "$2,300  (66% savings)",
+                "senior": "$3,200  (57% savings)"
+            },
+            "Philippines": {
+                "junior": " ( savings)",
+                "mid": "$1,273  (81% savings)",
+                "senior": "$1,455  (81% savings)"
+            },
+            "US": {
+                "junior": "$5,833 ",
+                "mid": "$6,666 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Social Media Manager": {
+            "LatAm": {
+                "junior": "$1,600  (65% savings)",
+                "mid": "$2,500  (57% savings)",
+                "senior": "$3,200  (55% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (78% savings)",
+                "mid": "$1,514  (74% savings)",
+                "senior": "$2,270  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (78% savings)",
+                "mid": "$1,200  (79% savings)",
+                "senior": "$1,400  (80% savings)"
+            },
+            "US": {
+                "junior": "$4,583 ",
+                "mid": "$5,833 ",
+                "senior": "$7,083 "
+            }
+        }
+    },
+    {
+        "Software Engineer": {
+            "LatAm": {
+                "junior": "$2,750  (63% savings)",
+                "mid": "$4,250  (51% savings)",
+                "senior": "$5,750  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,600  (79% savings)",
+                "mid": "$2,700  (69% savings)",
+                "senior": "$3,800  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$2,000  (73% savings)",
+                "mid": "$2,600  (70% savings)",
+                "senior": "$3,000  (75% savings)"
+            },
+            "US": {
+                "junior": "$7,500 ",
+                "mid": "$8,750 ",
+                "senior": "$11,933 "
+            }
+        }
+    },
+    {
+        "Sound Designer": {
+            "LatAm": {
+                "junior": "$1,200  (71% savings)",
+                "mid": "$2,000  (66% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,300  (69% savings)",
+                "mid": "$1,700  (71% savings)",
+                "senior": "$2,300  (69% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (81% savings)",
+                "mid": "$1,000  (83% savings)",
+                "senior": "$1,400  (81% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Sound Engineer": {
+            "LatAm": {
+                "junior": "$1,250  (70% savings)",
+                "mid": "$2,000  (66% savings)",
+                "senior": "$3,000  (60% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,300  (69% savings)",
+                "mid": "$1,700  (71% savings)",
+                "senior": "$2,300  (69% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,300  (78% savings)",
+                "senior": "$1,500  (80% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Stock Photographer": {
+            "LatAm": {
+                "junior": "$1,200  (65% savings)",
+                "mid": "$1,800  (61% savings)",
+                "senior": "$3,300  (49% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,243  (73% savings)",
+                "senior": "$1,946  (70% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (77% savings)",
+                "mid": "$1,000  (79% savings)",
+                "senior": "$1,400  (78% savings)"
+            },
+            "US": {
+                "junior": "$3,458 ",
+                "mid": "$4,662 ",
+                "senior": "$6,458 "
+            }
+        }
+    },
+    {
+        "Storyboard Artist": {
+            "LatAm": {
+                "junior": "$1,200  (71% savings)",
+                "mid": "$2,000  (66% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,100  (74% savings)",
+                "mid": "$1,450  (75% savings)",
+                "senior": "$2,300  (69% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,200  (79% savings)",
+                "senior": "$1,400  (81% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "System Administrator": {
+            "LatAm": {
+                "junior": "$1,700  (66% savings)",
+                "mid": "$3,000  (52% savings)",
+                "senior": "$4,200  (44% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,300  (74% savings)",
+                "mid": "$2,100  (66% savings)",
+                "senior": "$3,000  (60% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (76% savings)",
+                "mid": "$1,500  (76% savings)",
+                "senior": "$2,000  (73% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,250 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Talent Acquisition Specialist": {
+            "LatAm": {
+                "junior": "$1,300  (69% savings)",
+                "mid": "$2,100  (64% savings)",
+                "senior": "$3,600  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (74% savings)",
+                "mid": "$1,622  (72% savings)",
+                "senior": "$2,432  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,300  (78% savings)",
+                "senior": "$1,400  (81% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Tax Consultant": {
+            "LatAm": {
+                "junior": "$2,000  (60% savings)",
+                "mid": "$3,500  (48% savings)",
+                "senior": "$4,500  (46% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,622  (68% savings)",
+                "mid": "$2,703  (59% savings)",
+                "senior": "$3,784  (55% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (80% savings)",
+                "mid": "$1,200  (82% savings)",
+                "senior": "$1,400  (83% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,667 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Technical Recruiter": {
+            "LatAm": {
+                "junior": "$1,300  (69% savings)",
+                "mid": "$2,100  (64% savings)",
+                "senior": "$3,600  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (74% savings)",
+                "mid": "$1,622  (72% savings)",
+                "senior": "$2,432  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,100  (81% savings)",
+                "senior": "$1,200  (84% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Technical Support Specialist": {
+            "LatAm": {
+                "junior": "$1,200  (64% savings)",
+                "mid": "$2,500  (45% savings)",
+                "senior": "$3,500  (40% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,351  (71% savings)",
+                "senior": "$2,162  (63% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,200  (74% savings)",
+                "senior": "$1,400  (76% savings)"
+            },
+            "US": {
+                "junior": "$3,333 ",
+                "mid": "$4,583 ",
+                "senior": "$5,833 "
+            }
+        }
+    },
+    {
+        "Technical Writer": {
+            "LatAm": {
+                "junior": "$1,800  (64% savings)",
+                "mid": "$2,500  (60% savings)",
+                "senior": "$3,600  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (78% savings)",
+                "mid": "$1,622  (74% savings)",
+                "senior": "$2,432  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (78% savings)",
+                "mid": "$1,300  (79% savings)",
+                "senior": "$1,400  (81% savings)"
+            },
+            "US": {
+                "junior": "$5,000 ",
+                "mid": "$6,250 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Telesales Agent": {
+            "LatAm": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,800  (57% savings)",
+                "senior": "$3,200  (36% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,200  (71% savings)",
+                "senior": "$1,400  (72% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,200  (71% savings)",
+                "senior": "$1,400  (72% savings)"
+            },
+            "US": {
+                "junior": "$3,333 ",
+                "mid": "$4,167 ",
+                "senior": "$5,000 "
+            }
+        }
+    },
+    {
+        "Transcriber": {
+            "LatAm": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,800  (61% savings)",
+                "senior": "$3,300  (49% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,243  (73% savings)",
+                "senior": "$1,946  (70% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (71% savings)",
+                "mid": "$1,300  (72% savings)",
+                "senior": "$1,400  (78% savings)"
+            },
+            "US": {
+                "junior": "$3,458 ",
+                "mid": "$4,662 ",
+                "senior": "$6,458 "
+            }
+        }
+    },
+    {
+        "Translator": {
+            "LatAm": {
+                "junior": "$1,100  (74% savings)",
+                "mid": "$2,500  (57% savings)",
+                "senior": "$4,000  (47% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,351  (77% savings)",
+                "senior": "$2,162  (71% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,300  (78% savings)",
+                "senior": "$1,400  (81% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Travel Agent": {
+            "LatAm": {
+                "junior": "$1,150  (71% savings)",
+                "mid": "$2,000  (59% savings)",
+                "senior": "$3,000  (49% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (72% savings)",
+                "mid": "$1,400  (72% savings)",
+                "senior": "$2,000  (66% savings)"
+            },
+            "Philippines": {
+                "junior": "$900  (77% savings)",
+                "mid": "$1,050  (79% savings)",
+                "senior": "$1,250  (79% savings)"
+            },
+            "US": {
+                "junior": "$3,917 ",
+                "mid": "$4,917 ",
+                "senior": "$5,917 "
+            }
+        }
+    },
+    {
+        "UI/UX Designer": {
+            "LatAm": {
+                "junior": "$1,800  (75% savings)",
+                "mid": "$3,000  (64% savings)",
+                "senior": "$3,985  (60% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,300  (82% savings)",
+                "mid": "$2,200  (74% savings)",
+                "senior": "$2,700  (73% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (83% savings)",
+                "mid": "$1,500  (82% savings)",
+                "senior": "$2,000  (80% savings)"
+            },
+            "US": {
+                "junior": "$7,083 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "UI/UX Designer": {
+            "LatAm": {
+                "junior": "$1,800  (75% savings)",
+                "mid": "$2,500  (70% savings)",
+                "senior": "$3,800  (62% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,300  (82% savings)",
+                "mid": "$2,200  (74% savings)",
+                "senior": "$2,700  (73% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (83% savings)",
+                "mid": "$1,600  (81% savings)",
+                "senior": "$2,000  (80% savings)"
+            },
+            "US": {
+                "junior": "$7,083 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "Underwritter": {
+            "LatAm": {
+                "junior": "$1,500  (57% savings)",
+                "mid": "$2,750  (39% savings)",
+                "senior": "$3,700  (33% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,081  (69% savings)",
+                "mid": "$1,400  (69% savings)",
+                "senior": "$2,000  (64% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (69% savings)",
+                "mid": "$1,300  (71% savings)",
+                "senior": "$1,500  (73% savings)"
+            },
+            "US": {
+                "junior": "$3,500 ",
+                "mid": "$4,500 ",
+                "senior": "$5,500 "
+            }
+        }
+    },
+    {
+        "Video Editor": {
+            "LatAm": {
+                "junior": "$1,200  (71% savings)",
+                "mid": "$2,000  (66% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,351  (77% savings)",
+                "senior": "$2,162  (71% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (74% savings)",
+                "mid": "$1,300  (78% savings)",
+                "senior": "$1,400  (81% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Virtual Assistant": {
+            "LatAm": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,800  (57% savings)",
+                "senior": "$3,300  (34% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,243  (70% savings)",
+                "senior": "$1,946  (61% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (70% savings)",
+                "mid": "$1,200  (71% savings)",
+                "senior": "$1,400  (72% savings)"
+            },
+            "US": {
+                "junior": "$3,333 ",
+                "mid": "$4,167 ",
+                "senior": "$5,000 "
+            }
+        }
+    },
+    {
+        "Voice Actor": {
+            "LatAm": {
+                "junior": "$1,250  (70% savings)",
+                "mid": "$2,000  (66% savings)",
+                "senior": "$3,000  (60% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (68% savings)",
+                "mid": "$1,800  (69% savings)",
+                "senior": "$3,000  (60% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (81% savings)",
+                "mid": "$1,000  (83% savings)",
+                "senior": "$1,200  (84% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Voiceover Artist": {
+            "LatAm": {
+                "junior": "$1,500  (64% savings)",
+                "mid": "$1,900  (67% savings)",
+                "senior": "$3,400  (55% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,200  (71% savings)",
+                "mid": "$1,700  (71% savings)",
+                "senior": "$2,100  (72% savings)"
+            },
+            "Philippines": {
+                "junior": "$800  (81% savings)",
+                "mid": "$1,000  (83% savings)",
+                "senior": "$1,400  (81% savings)"
+            },
+            "US": {
+                "junior": "$4,166 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "Web Designer": {
+            "LatAm": {
+                "junior": "$2,300  (61% savings)",
+                "mid": "$3,500  (51% savings)",
+                "senior": "$4,000  (52% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (83% savings)",
+                "mid": "$1,351  (81% savings)",
+                "senior": "$1,892  (77% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (79% savings)",
+                "mid": "$1,500  (79% savings)",
+                "senior": "$2,000  (76% savings)"
+            },
+            "US": {
+                "junior": "$5,833 ",
+                "mid": "$7,083 ",
+                "senior": "$8,333 "
+            }
+        }
+    },
+    {
+        "Web Developer": {
+            "LatAm": {
+                "junior": "$1,800  (72% savings)",
+                "mid": "$2,500  (69% savings)",
+                "senior": "$3,500  (64% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,300  (80% savings)",
+                "mid": "$2,027  (75% savings)",
+                "senior": "$3,000  (69% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (81% savings)",
+                "mid": "$1,500  (81% savings)",
+                "senior": "$2,000  (79% savings)"
+            },
+            "US": {
+                "junior": "$6,405 ",
+                "mid": "$8,017 ",
+                "senior": "$9,666 "
+            }
+        }
+    },
+    {
+        "WordPress Developer": {
+            "LatAm": {
+                "junior": "$1,800  (70% savings)",
+                "mid": "$2,500  (63% savings)",
+                "senior": "$3,500  (53% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,196  (80% savings)",
+                "mid": "$1,757  (74% savings)",
+                "senior": "$2,304  (69% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,200  (80% savings)",
+                "mid": "$1,500  (78% savings)",
+                "senior": "$2,000  (73% savings)"
+            },
+            "US": {
+                "junior": "$5,927 ",
+                "mid": "$6,666 ",
+                "senior": "$7,500 "
+            }
+        }
+    },
+    {
+        "3D Animator": {
+            "LatAm": {
+                "junior": "$1,800  (72% savings)",
+                "mid": "$2,400  (71% savings)",
+                "senior": "$3,600  (64% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,000  (84% savings)",
+                "mid": "$1,514  (82% savings)",
+                "senior": "$2,270  (77% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,100  (83% savings)",
+                "mid": "$1,500  (82% savings)",
+                "senior": "$1,700  (83% savings)"
+            },
+            "US": {
+                "junior": "$6,386 ",
+                "mid": "$8,333 ",
+                "senior": "$10,000 "
+            }
+        }
+    },
+    {
+        "3D Modeler": {
+            "LatAm": {
+                "junior": "$1,800  (57% savings)",
+                "mid": "$2,500  (57% savings)",
+                "senior": "$4,000  (47% savings)"
+            },
+            "South Africa": {
+                "junior": "$1,351  (68% savings)",
+                "mid": "$1,600  (73% savings)",
+                "senior": "$2,400  (68% savings)"
+            },
+            "Philippines": {
+                "junior": "$1,000  (76% savings)",
+                "mid": "$1,300  (78% savings)",
+                "senior": "$1,600  (79% savings)"
+            },
+            "US": {
+                "junior": "$4,167 ",
+                "mid": "$5,833 ",
+                "senior": "$7,500 "
+            }
+        }
+    }
+]
